@@ -1,0 +1,124 @@
+Prefix(:=<http://nishanth.org/algebra-its-nishanth#>)
+Prefix(swrlb:=<http://www.w3.org/2003/11/swrlb#>)
+
+# SWRL rules for numeric comparison per exercise
+# Exercise 1
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_1) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 4) -> :hasFeedback(?a, :hint_correct_1)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_1) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 4) -> :producesError(?a, :err_wrong_value_1) ^ :hasFeedback(?a, :hint_wrong_1)
+
+# Exercise 2
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_2) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 2) -> :hasFeedback(?a, :hint_correct_2)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_2) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 2) -> :producesError(?a, :err_wrong_value_2) ^ :hasFeedback(?a, :hint_wrong_2)
+
+# Exercise 3
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_3) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 5) -> :hasFeedback(?a, :hint_correct_3)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_3) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 5) -> :producesError(?a, :err_wrong_value_3) ^ :hasFeedback(?a, :hint_wrong_3)
+
+# Exercise 4
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_4) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 3) -> :hasFeedback(?a, :hint_correct_4)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_4) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 3) -> :producesError(?a, :err_wrong_value_4) ^ :hasFeedback(?a, :hint_wrong_4)
+
+# Exercise 5
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_5) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 10) -> :hasFeedback(?a, :hint_correct_5)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_5) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 10) -> :producesError(?a, :err_wrong_value_5) ^ :hasFeedback(?a, :hint_wrong_5)
+
+# Exercise 6
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_6) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 2) -> :hasFeedback(?a, :hint_correct_6)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_6) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 2) -> :producesError(?a, :err_wrong_value_6) ^ :hasFeedback(?a, :hint_wrong_6)
+
+# Exercise 7
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_7) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -0.6666666667) -> :hasFeedback(?a, :hint_correct_7)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_7) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, -0.6666666667) -> :producesError(?a, :err_wrong_value_7) ^ :hasFeedback(?a, :hint_wrong_7)
+
+# Exercise 8
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_8) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 8) -> :hasFeedback(?a, :hint_correct_8)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_8) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 8) -> :producesError(?a, :err_wrong_value_8) ^ :hasFeedback(?a, :hint_wrong_8)
+
+# Exercise 9
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_9) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 2) -> :hasFeedback(?a, :hint_correct_9)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_9) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 2) -> :producesError(?a, :err_wrong_value_9) ^ :hasFeedback(?a, :hint_wrong_9)
+
+# Exercise 10
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_10) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -0.5) -> :hasFeedback(?a, :hint_correct_10)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_10) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, -0.5) -> :producesError(?a, :err_wrong_value_10) ^ :hasFeedback(?a, :hint_wrong_10)
+
+# Exercise 11
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_11) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 7) -> :hasFeedback(?a, :hint_correct_11)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_11) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 7) -> :producesError(?a, :err_wrong_value_11) ^ :hasFeedback(?a, :hint_wrong_11)
+
+# Exercise 12
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_12) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 3) -> :hasFeedback(?a, :hint_correct_12)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_12) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 3) -> :producesError(?a, :err_wrong_value_12) ^ :hasFeedback(?a, :hint_wrong_12)
+
+# Exercise 13
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_13) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 8) -> :hasFeedback(?a, :hint_correct_13)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_13) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 8) -> :producesError(?a, :err_wrong_value_13) ^ :hasFeedback(?a, :hint_wrong_13)
+
+# Exercise 14
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_14) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 3) -> :hasFeedback(?a, :hint_correct_14)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_14) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 3) -> :producesError(?a, :err_wrong_value_14) ^ :hasFeedback(?a, :hint_wrong_14)
+
+# Exercise 15
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_15) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 3) -> :hasFeedback(?a, :hint_correct_15)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_15) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 3) -> :producesError(?a, :err_wrong_value_15) ^ :hasFeedback(?a, :hint_wrong_15)
+
+# Exercise 16
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_16) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 20) -> :hasFeedback(?a, :hint_correct_16)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_16) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 20) -> :producesError(?a, :err_wrong_value_16) ^ :hasFeedback(?a, :hint_wrong_16)
+
+# Exercise 17
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_17) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 4) -> :hasFeedback(?a, :hint_correct_17)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_17) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 4) -> :producesError(?a, :err_wrong_value_17) ^ :hasFeedback(?a, :hint_wrong_17)
+
+# Exercise 18
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_18) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 4) -> :hasFeedback(?a, :hint_correct_18)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_18) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 4) -> :producesError(?a, :err_wrong_value_18) ^ :hasFeedback(?a, :hint_wrong_18)
+
+# Exercise 19
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_19) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 3) -> :hasFeedback(?a, :hint_correct_19)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_19) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 3) -> :producesError(?a, :err_wrong_value_19) ^ :hasFeedback(?a, :hint_wrong_19)
+
+# Exercise 20
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_20) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, 2) -> :hasFeedback(?a, :hint_correct_20)
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_20) ^ :usedValue(?a, ?v) ^ swrlb:notEqual(?v, 2) -> :producesError(?a, :err_wrong_value_20) ^ :hasFeedback(?a, :hint_wrong_20)
+
+# sign heuristic: usedValue equals negative expected -> sign hint
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_1) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -4) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_2) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -2) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_3) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -5) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_4) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -3) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_5) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -10) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_6) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -2) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_7) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -0.6666666667) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_8) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -8) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_9) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -2) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_10) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -0.5) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_11) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -7) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_12) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -3) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_13) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -8) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_14) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -3) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_15) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -3) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_16) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -20) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_17) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -4) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_18) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -4) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_19) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -3) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)
+
+Attempt(?a) ^ :attemptedExercise(?a, :exercise_20) ^ :usedValue(?a, ?v) ^ swrlb:equal(?v, -2) -> :producesError(?a, :err_sign_mistake) ^ :hasFeedback(?a, :hint_sign_mistake)

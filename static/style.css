@@ -1,0 +1,12 @@
+body{font-family:Inter,system-ui,Arial;background:#fffdf6;color:#2b2b2b;margin:0;padding:0}
+.wrap{max-width:820px;margin:30px auto;background:#ffffff;padding:22px;border-radius:12px;box-shadow:0 8px 30px rgba(43,43,43,0.06)}
+header h1{margin:0;font-size:22px;color:#b44d00}
+header p{color:#b44d00;margin:6px 0 18px}
+.ex-list{list-style:none;padding:0;margin:0}
+.ex-list li{padding:10px 0;border-bottom:1px solid #fff1e6}
+.ex-list a{text-decoration:none;color:#c85a12}
+.prompt{background:#fff8f0;padding:12px;border-radius:8px;font-size:18px}
+button{background:#0066a2;color:#fff;padding:10px 14px;border:none;border-radius:8px;cursor:pointer}
+.hints li{background:#eef8ff;padding:10px;border-radius:6px;margin:8px 0;border-left:4px solid #0066a2}
+.success{background:#ecfdf5;padding:10px;border-radius:6px;border-left:4px solid #10b981}
+footer{margin-top:14px;color:#64748b;font-size:13px}

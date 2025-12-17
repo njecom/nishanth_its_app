@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Exercise</title><link rel='stylesheet' href='/static/style.css'></head><body>
+<div class='wrap'><a href='{{ url_for('index') }}'>&larr; Back</a><h2>Exercise</h2><p class='prompt'>{{ exercise.text }}</p>
+<form action='{{ url_for('submit', eid=exercise.id) }}' method='post'><label>Your numeric answer (e.g., 4, -0.5, 3/4):</label><br>
+<input type='text' name='answer_text' required style='width:100%'><br><div style='margin-top:12px'><button type='submit'>Submit</button></div></form></div></body></html>

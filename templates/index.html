@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Nishant Algebra ITS</title><link rel='stylesheet' href='/static/style.css'></head><body>
+<div class='wrap'><header><h1>Nishant - Algebra Tutor</h1><p>Solve for x: linear algebra practice</p></header>
+<main><ul class='ex-list'>{% for ex in exercises %}<li><a href='{{ url_for('exercise', eid=ex.id) }}'>{{ ex.text }}</a></li>{% endfor %}</ul></main>
+<footer>Ontology-backed, deterministic feedback</footer></div></body></html>

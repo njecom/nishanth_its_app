@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Result</title><link rel='stylesheet' href='/static/style.css'></head><body>
+<div class='wrap'><a href='{{ url_for('index') }}'>&larr; Back</a><h2>Result</h2><p><strong>Your answer:</strong> {{ answer }}</p>
+{% if expected is not none %}<p><strong>Expected value:</strong> {{ expected }}</p>{% endif %}
+{% if hints %}<h3>Feedback & Explanation</h3><ul class='hints'>{% for h in hints %}<li>{{ h }}</li>{% endfor %}</ul>{% else %}<p class='success'>No issues detected.</p>{% endif %}</div></body></html>
